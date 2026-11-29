@@ -141,8 +141,10 @@
 
 ## 제13주차(Path Analysis)
 
--  [**A섹션: Path Analysis and Mediation Effect**](https://github.com/hxk271/QASS/blob/main/archive/Beamer_계량분석_W13A.pdf)
+-  [**A섹션: Causal Diagram**](https://github.com/hxk271/QASS/blob/main/archive/Beamer_계량분석_W13A.pdf)
 
+-  [**B섹션: Path Analysis and Mediation Effect**](https://github.com/hxk271/QASS/blob/main/archive/Beamer_계량분석_W13B.pdf)
+  
 -  [코드 #13](https://github.com/hxk271/QASS/blob/main/archive/W13.do)
 
 
