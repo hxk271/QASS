@@ -137,5 +137,31 @@
 -  [코드 #12](https://github.com/hxk271/QASS/blob/main/archive/W12.do)
 
 
+<br/>
+
+## 제13주차(Path Analysis)
+
+-  [**A섹션: Path Analysis and Mediation Effect**](https://github.com/hxk271/QASS/blob/main/archive/Beamer_계량분석_W13A.pdf)
+
+-  [코드 #13](https://github.com/hxk271/QASS/blob/main/archive/W13.do)
 
 
+<br/>
+
+## 제14주차(Basic Categorical Data Analyses)
+
+-  [**A섹션: Binary Logistic Regression**](https://github.com/hxk271/QASS/blob/main/archive/Beamer_계량분석_W14A.pdf)
+
+-  [**B섹션: Multinomial and Ordered Logistic Regression**](https://github.com/hxk271/QASS/blob/main/archive/Beamer_계량분석_W14B.pdf)
+
+-  [코드 #14](https://github.com/hxk271/QASS/blob/main/archive/W14.do)
+
+
+<br/>
+
+## 제15주차(기말시험)
+
+
+<br/>
+
+사랑하는 2026년 2학기 계량분석 수강생 여러분, 한 학기동안 수고 많았습니다!
